@@ -36,16 +36,17 @@ The quota numbers live in a browser console that you have to open, log into, and
 
 ## 安装 / Install
 
-**从 npm（推荐）：**
-
-```sh
-dsh plugin --profile web add dsh-sensenova-quota
-```
-
 **从 GitHub Release：**
 
 ```sh
-dsh plugin --profile web add -w "https://github.com/<owner>/dsh-sensenova-quota/releases/latest/download/dsh-sensenova-quota.tgz"
+dsh plugin --profile web add -w "https://github.com/FoxCatEye/dsh-sensenova-quota/releases/latest/download/dsh-sensenova-quota.tgz"
+```
+
+**从 npm：暂未发布。**
+
+```sh
+# 尚未发布到 npm，此命令暂时不可用
+dsh plugin --profile web add dsh-sensenova-quota
 ```
 
 安装后左侧栏即出现卡片，点击标题栏旁的账号区域填入商汤控制台账号密码即可。
