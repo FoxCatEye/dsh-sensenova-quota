@@ -1,0 +1,12 @@
+# dsh-sensenova-quota — 侧栏商汤积分池额度
+#
+# 一行挂载：宿主侧（薄包装原插件，登录+取数）+ 浏览器侧（侧栏卡片）。
+# 登录在侧栏卡片内完成（账号密码 → 原插件的 /account 路由）。
+- insert:
+    - id: dsh-sensenova-quota
+      name: dsh-sensenova-quota
+      config:
+        # 原插件配置可在此透传覆盖（consoleBase / apiBase / pollSeconds 等）。
+        # 模型接入已在本插件宿主层强制关闭，这里无需配置。
+        consoleBase: https://platform.sensenova.cn
+# rev2: 客户端 fetch 改为文档相对路径（支持子路径部署）

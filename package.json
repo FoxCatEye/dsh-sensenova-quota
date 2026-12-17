@@ -1,0 +1,70 @@
+{
+  "name": "dsh-sensenova-quota",
+  "displayName": "DSH SenseNova Quota",
+  "icon": "./icon.svg",
+  "version": "0.1.0",
+  "description": "在 DSH 左侧栏显示商汤（SenseNova）Token Plan 积分池额度：5 小时滚动窗口、每周额度、返赠余额与到期。侧栏内直接登录，登录一次自动续期。",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "sensenova",
+    "日日新",
+    "商汤",
+    "quota",
+    "credits",
+    "usage",
+    "billing",
+    "sidebar",
+    "token-plan",
+    "model-provider"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "icon.svg",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build-release.mjs",
+    "prepublishOnly": "node scripts/build-release.mjs"
+  },
+  "dependencies": {
+    "dsh-connect-sensenova-token-plan": "0.10.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.2 <5.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.0-rc.2"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  },
+  "license": "MIT"
+}
