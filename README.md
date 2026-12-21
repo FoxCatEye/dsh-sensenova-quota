@@ -24,6 +24,8 @@ The quota numbers live in a browser console that you have to open, log into, and
 
 ## 截图 / Screenshot
 
+![商汤积分池侧栏卡片：通用积分池与 Flash-Lite 积分池，含 5h 窗口与周额度进度条](assets/quota-panel.png)
+
 侧栏卡片形态与商汤控制台的对应关系：
 
 | 商汤控制台 | 插件卡片 |
