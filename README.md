@@ -89,6 +89,15 @@ dsh plugin --profile web add dsh-sensenova-quota
 
 上游的模型适配器是懒加载的，且 `registerProvider` 默认为 `false`——两者叠加，pi-ai 在本插件下永远不会被加载。
 
+## 更新说明 / Changelog
+
+### v0.1.1（2026-12-28）
+
+- **修复**：登录态失效时，卡片改为显示「未登录」和登录表单，不再只显示「暂无积分池数据」；额度取数失败会显示具体原因。
+- **新增**：记住历史登录账号，登录表单里点一下即可自动填入账号和密码（保存在本机，最多 8 个，可删除）。
+
+完整历史见 [CHANGELOG.md](CHANGELOG.md)。
+
 ## 隐私 / Privacy
 
 账号密码只发往 `signin.sensecore.cn`（商汤自己的认证端点），用于换取 token；token 存在你的 DSH profile 里。额度数据只发往 `platform.sensenova.cn`（商汤控制台）。插件不经过任何第三方服务器。
