@@ -2,7 +2,7 @@
   "name": "dsh-sensenova-quota",
   "displayName": "DSH SenseNova Quota",
   "icon": "./icon.svg",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "在 DSH 左侧栏显示商汤（SenseNova）Token Plan 积分池额度：5 小时滚动窗口、每周额度、返赠余额与到期。侧栏内直接登录，登录一次自动续期。",
   "keywords": [
     "dsh-plugin",
